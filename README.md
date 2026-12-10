@@ -61,9 +61,9 @@ The final cleaned dataset is saved as:
 - Data visualization.
 
 ## 👩‍💻 Author
-**Nandini Pandigunta**
+**Pandigunta Nandini**
 
-GitHub: [Nandini1433](https://github.com/Nandini1433)
+GitHub: [Nandini1433]( https://github.com/pandiguntanandinareddy12)
 
 ---
 
