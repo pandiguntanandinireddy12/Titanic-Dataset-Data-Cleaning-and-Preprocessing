@@ -63,7 +63,7 @@ The final cleaned dataset is saved as:
 ## 👩‍💻 Author
 **Pandigunta Nandini**
 
-GitHub: [Nandini1433]( https://github.com/pandiguntanandinareddy12)
+GitHub: [Nandini1433]( https://github.com/pandiguntanandinireddy12)
 
 ---
 
