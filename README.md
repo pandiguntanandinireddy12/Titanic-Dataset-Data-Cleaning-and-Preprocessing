@@ -75,7 +75,7 @@ The final cleaned dataset is saved as:
 
 **Nandini Pandigunta**
 
-GitHub: https://github.com/pandiguntanandinareddy12
+GitHub: https://github.com/pandiguntanandinireddy12
 
 ---
 
